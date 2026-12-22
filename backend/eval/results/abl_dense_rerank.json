@@ -1,0 +1,251 @@
+{
+  "overall": {
+    "n": 36,
+    "hit@1": 0.694,
+    "hit@3": 0.861,
+    "hit@5": 0.861,
+    "hit@10": 0.917,
+    "mrr": 0.777
+  },
+  "by_type": {
+    "text": {
+      "n": 20,
+      "hit@1": 0.65,
+      "hit@3": 0.9,
+      "hit@5": 0.9,
+      "hit@10": 1.0,
+      "mrr": 0.781
+    },
+    "table": {
+      "n": 8,
+      "hit@1": 0.75,
+      "hit@3": 0.875,
+      "hit@5": 0.875,
+      "hit@10": 0.875,
+      "mrr": 0.792
+    },
+    "formula": {
+      "n": 8,
+      "hit@1": 0.75,
+      "hit@3": 0.75,
+      "hit@5": 0.75,
+      "hit@10": 0.75,
+      "mrr": 0.75
+    }
+  },
+  "misses": [
+    "q18",
+    "q20",
+    "q28",
+    "q32",
+    "q33"
+  ],
+  "unanswerable_top1": [
+    {
+      "id": "q37",
+      "top1_score": 0.04098052904009819
+    },
+    {
+      "id": "q38",
+      "top1_score": 0.1754540652036667
+    },
+    {
+      "id": "q39",
+      "top1_score": 0.09242472052574158
+    },
+    {
+      "id": "q40",
+      "top1_score": 0.3293016254901886
+    },
+    {
+      "id": "q41",
+      "top1_score": 0.09611339867115021
+    },
+    {
+      "id": "q42",
+      "top1_score": 0.0782056376338005
+    }
+  ],
+  "per_question": [
+    {
+      "id": "q01",
+      "type": "text",
+      "rank": 1
+    },
+    {
+      "id": "q02",
+      "type": "text",
+      "rank": 1
+    },
+    {
+      "id": "q03",
+      "type": "text",
+      "rank": 2
+    },
+    {
+      "id": "q04",
+      "type": "text",
+      "rank": 1
+    },
+    {
+      "id": "q05",
+      "type": "text",
+      "rank": 3
+    },
+    {
+      "id": "q06",
+      "type": "text",
+      "rank": 2
+    },
+    {
+      "id": "q07",
+      "type": "text",
+      "rank": 2
+    },
+    {
+      "id": "q08",
+      "type": "text",
+      "rank": 2
+    },
+    {
+      "id": "q09",
+      "type": "text",
+      "rank": 1
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "rank": 1
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "rank": 1
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "rank": 1
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "rank": 1
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "rank": 1
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "rank": 1
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "rank": 1
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "rank": 1
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "rank": 8
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "rank": 1
+    },
+    {
+      "id": "q20",
+      "type": "text",
+      "rank": 6
+    },
+    {
+      "id": "q21",
+      "type": "table",
+      "rank": 1
+    },
+    {
+      "id": "q22",
+      "type": "table",
+      "rank": 1
+    },
+    {
+      "id": "q23",
+      "type": "table",
+      "rank": 1
+    },
+    {
+      "id": "q24",
+      "type": "table",
+      "rank": 1
+    },
+    {
+      "id": "q25",
+      "type": "table",
+      "rank": 1
+    },
+    {
+      "id": "q26",
+      "type": "table",
+      "rank": 1
+    },
+    {
+      "id": "q27",
+      "type": "table",
+      "rank": 3
+    },
+    {
+      "id": "q28",
+      "type": "table",
+      "rank": null
+    },
+    {
+      "id": "q29",
+      "type": "formula",
+      "rank": 1
+    },
+    {
+      "id": "q30",
+      "type": "formula",
+      "rank": 1
+    },
+    {
+      "id": "q31",
+      "type": "formula",
+      "rank": 1
+    },
+    {
+      "id": "q32",
+      "type": "formula",
+      "rank": null
+    },
+    {
+      "id": "q33",
+      "type": "formula",
+      "rank": null
+    },
+    {
+      "id": "q34",
+      "type": "formula",
+      "rank": 1
+    },
+    {
+      "id": "q35",
+      "type": "formula",
+      "rank": 1
+    },
+    {
+      "id": "q36",
+      "type": "formula",
+      "rank": 1
+    }
+  ]
+}

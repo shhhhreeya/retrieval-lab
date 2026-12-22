@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { height: 100%; }
+body { @apply bg-slate-50 text-slate-900 antialiased; }
+
+/* assistant answer (markdown) */
+.answer p { @apply my-2 leading-relaxed; }
+.answer ul { @apply my-2 list-disc pl-5; }
+.answer ol { @apply my-2 list-decimal pl-5; }
+.answer li { @apply my-0.5; }
+.answer code { @apply rounded bg-slate-100 px-1 py-0.5 text-[0.85em]; }
+.answer pre { @apply my-2 overflow-x-auto rounded-lg bg-slate-900 p-3 text-slate-100; }
+.answer pre code { @apply bg-transparent p-0 text-inherit; }
+.answer .katex-display { @apply overflow-x-auto overflow-y-hidden py-1; }

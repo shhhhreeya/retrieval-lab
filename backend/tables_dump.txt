@@ -1,0 +1,444 @@
+﻿
+> C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0007.md:1:### TABLE 1: BLEU scores of the trained models
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0007.md:2:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0007.md:3:Table 1: BLEU scores of the trained models computed on the test set. The second 
+and third columns show respectively the scores on all the sentences and, on the sentences 
+without any unknown word in themselves and in the reference translations. Note that 
+RNNsearch-$50^*$ was trained much longer until the performance on the development set 
+stopped improving. ($\circ$) We disallowed the models to generate [UNK] tokens when only 
+the sentences having no unknown words were evaluated (last column).
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0007.md:4:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0007.md:5:| Model | All | No $\text{UNK}^\circ$ |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0007.md:6:| :--- | :---: | :---: |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0007.md:7:| RNNencdec-30 | 13.93 | 24.19 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0007.md:8:| RNNsearch-30 | 21.50 | 31.44 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0007.md:9:| RNNencdec-50 | 17.82 | 26.71 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0007.md:10:| RNNsearch-50 | 26.75 | 34.16 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0007.md:11:| RNNsearch-$50^*$ | 28.45 | 36.15 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0007.md:12:| Moses | 33.30 | 35.63 |
+> C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:1:### TABLE 2: Learning statistics and relevant information
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:2:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:3:Table 2: Learning statistics and relevant information. Each update corresponds 
+to updating the parameters once using a single minibatch. One epoch is one pass through the 
+training set. NLL is the average conditional log-probabilities of the sentences in either 
+the training set or the development set. Note that the lengths of the sentences differ.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:4:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:5:| Model | Updates ($\times 10^5$) | Epochs | Hours | GPU | Train NLL | Dev. NLL |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:6:| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:7:| RNNenc-30 | 8.46 | 6.4 | 109 | TITAN BLACK | 28.1 | 53.0 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:8:| RNNenc-50 | 6.00 | 4.5 | 108 | Quadro K-6000 | 44.0 | 43.6 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:9:| RNNsearch-30 | 4.71 | 3.6 | 113 | TITAN BLACK | 26.7 | 47.2 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:10:| RNNsearch-50 | 2.88 | 2.2 | 111 | Quadro K-6000 | 40.7 | 38.1 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:11:| RNNsearch-50* | 6.77 | 5.0 | 252 | Quadro K-6000 | 36.7 | 35.2 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:12:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:13:### EQUATION (): Attention weights
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:14:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:15:$$\alpha_{ij} = \frac{\exp{(e_{ij})}}{\sum_{k=1}^{T_x} \exp{(e_{ik})}}$$
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:16:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\071b16f25117\031c4744\
+p0014.md:17:Where $h_j$ is the $j$-th annotation in the source sentence, $v_a \in 
+\mathbb{R}^{n'}$, $W_a \in \mathbb{R}^{n' \times n}$ and $U_a \in \mathbb{R}^{n' \times 
+2n}$ are weight matrices, and $c_i$ is the context vector.
+> C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:1:### TABLE 1: Maximum path lengths, per-layer complexity and minimum number of 
+sequential operations for different layer types.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:2:Table 1: Maximum path lengths, per-layer complexity and minimum number of 
+sequential operations for different layer types. $n$ is the sequence length, $d$ is the 
+representation dimension, $k$ is the kernel size of convolutions and $r$ the size of the 
+neighborhood in restricted self-attention.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:3:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:4:| Layer Type | Complexity per Layer | Sequential Operations | Maximum Path 
+Length |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:5:| :--- | :---: | :---: | :---: |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:6:| Self-Attention | $O(n^2 \cdot d)$ | $O(1)$ | $O(1)$ |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:7:| Recurrent | $O(n \cdot d^2)$ | $O(n)$ | $O(n)$ |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:8:| Convolutional | $O(k \cdot n \cdot d^2)$ | $O(1)$ | $O(\log_k(n))$ |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:9:| Self-Attention (restricted) | $O(r \cdot n \cdot d)$ | $O(1)$ | $O(n/r)$ |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:10:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:11:### EQUATION (): Positional encoding (even index)
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:12:$$PE_{(pos,2i)} = sin(pos/10000^{2i/d_{\text{model}}})$$
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:13:where $pos$ is the position and $i$ is the dimension.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:14:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:15:### EQUATION (): Positional encoding (odd index)
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:16:$$PE_{(pos,2i+1)} = cos(pos/10000^{2i/d_{\text{model}}})$$
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0006.md:17:where $pos$ is the position and $i$ is the dimension.
+> C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0008.md:1:### TABLE 2: The Transformer achieves better BLEU scores than previous 
+state-of-the-art models on the English-to-German and English-to-French newstest2014 tests 
+at a fraction of the training cost.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0008.md:2:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0008.md:3:| Model | BLEU EN-DE | BLEU EN-FR | Training Cost (FLOPs) EN-DE | Training Cost 
+(FLOPs) EN-FR |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0008.md:4:| :--- | :---: | :---: | :---: | :---: |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0008.md:5:| ByteNet [15] | 23.75 | | | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0008.md:6:| Deep-Att + PosUnk [32] | | 39.2 | | $1.0 \cdot 10^{20}$ |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0008.md:7:| GNMT + RL [31] | 24.6 | 39.2 | $2.3 \cdot 10^{19}$ | $1.4 \cdot 10^{20}$ |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0008.md:8:| ConvS2S [8] | 25.16 | 40.46 | $9.6 \cdot 10^{18}$ | $1.5 \cdot 10^{20}$ |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0008.md:9:| MoE [26] | 26.03 | 40.56 | $2.0 \cdot 10^{19}$ | $1.2 \cdot 10^{20}$ |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0008.md:10:| Deep-Att + PosUnk Ensemble [32] | | 40.4 | | $8.0 \cdot 10^{20}$ |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0008.md:11:| GNMT + RL Ensemble [31] | 26.30 | 41.16 | $1.8 \cdot 10^{20}$ | $1.1 \cdot 
+10^{21}$ |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0008.md:12:| ConvS2S Ensemble [8] | 26.36 | **41.29** | $7.7 \cdot 10^{19}$ | $1.2 \cdot 
+10^{21}$ |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0008.md:13:| Transformer (base model) | 27.3 | 38.1 | **$3.3 \cdot 10^{18}$** | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0008.md:14:| Transformer (big) | **28.4** | **41.0** | | $2.3 \cdot 10^{19}$ |
+> C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:1:### TABLE 3: Variations on the Transformer architecture
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:2:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:3:Table 3: Variations on the Transformer architecture. Unlisted values are 
+identical to those of the base model. All metrics are on the English-to-German translation 
+development set, newstest2013. Listed perplexities are per-wordpiece, according to our 
+byte-pair encoding, and should not be compared to per-word perplexities.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:4:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:5:| | $N$ | $d_{\text{model}}$ | $d_{\text{ff}}$ | $h$ | $d_k$ | $d_v$ | 
+$P_{\text{drop}}$ | $\epsilon_{ls}$ | train steps | PPL (dev) | BLEU (dev) | params $\times 
+10^6$ |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:6:|---|---|---|---|---|---|---|---|---|---|---|---|---|
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:7:| base | 6 | 512 | 2048 | 8 | 64 | 64 | 0.1 | 0.1 | 100K | 4.92 | 25.8 | 65 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:8:| (A) | | | | 1 | 512 | 512 | | | | 5.29 | 24.9 | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:9:| | | | | 4 | 128 | 128 | | | | 5.00 | 25.5 | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:10:| | | | | 16 | 32 | 32 | | | | 4.91 | 25.8 | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:11:| | | | | 32 | 16 | 16 | | | | 5.01 | 25.4 | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:12:| (B) | | | | | 16 | | | | | 5.16 | 25.1 | 58 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:13:| | | | | | 32 | | | | | 5.01 | 25.4 | 60 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:14:| (C) | 2 | | | | | | | | | 6.11 | 23.7 | 36 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:15:| | 4 | | | | | | | | | 5.19 | 25.3 | 50 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:16:| | 8 | | | | | | | | | 4.88 | 25.5 | 80 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\8656df5ece8f\031c4744\
+p0009.md:17:| | | 256 | | | 32 | 32 | | | | 5.75 | 24.5 | 28 |
+> C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:1:### TABLE 1: GLUE Test results, scored by the evaluation server
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:2:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:3:Table 1: GLUE Test results, scored by the evaluation server 
+(https://gluebenchmark.com/leaderboard). The number below each task denotes the number of 
+training examples. The “Average” column is slightly different than the official GLUE score, 
+since we exclude the problematic WNLI set. $\text{BERT}$ and OpenAI GPT are single-model, 
+single task. F1 scores are reported for QQP and MRPC, Spearman correlations are reported 
+for STS-B, and accuracy scores are reported for the other tasks. We exclude entries that 
+use BERT as one of their components.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:4:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:5:| System | MNLI-(m/mm) 392k | QQP 363k | QNLl 108k | SST-2 67k | CoLA 8.5k | 
+STS-B 5.7k | MRPC 3.5k | RTE 2.5k | Average - |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:6:| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:7:| Pre-OpenAI SOTA | 80.6/80.1 | 66.1 | 82.3 | 93.2 | 35.0 | 81.0 | 86.0 | 61.7 | 
+74.0 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:8:| BiLSTM+ELMo+Attn | 76.4/76.1 | 64.8 | 79.8 | 90.4 | 36.0 | 73.3 | 84.9 | 56.8 
+| 71.0 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:9:| OpenAI GPT | 82.1/81.4 | 70.3 | 87.4 | 91.3 | 45.4 | 80.0 | 82.3 | 56.0 | 75.1 
+|
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:10:| $\text{BERT}_{\text{BASE}}$ | 84.6/83.4 | 71.2 | 90.5 | 93.5 | 52.1 | 85.8 | 
+88.9 | 66.4 | 79.6 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:11:| $\text{BERT}_{\text{LARGE}}$ | **86.7/85.9** | **72.1** | **92.7** | **94.9** 
+| **60.5** | **86.5** | **89.3** | **70.1** | **82.1** |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:12:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:13:---
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:14:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:15:### EQUATION (): Probability of word i being the start of the answer span
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:16:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0006.md:17:$$P_i = \frac{e^{S \cdot T_i}}{\sum_j e^{S \cdot T_j}}$$
+> C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:1:### TABLE 2: SQuAD 1.1 results
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:2:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:3:Caption: Table 2: SQuAD 1.1 results. The BERT ensemble is 7x systems which use 
+different pre-training checkpoints and fine-tuning seeds.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:4:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:5:| System | Dev EM | Dev F1 | Test EM | Test F1 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:6:| :--- | :---: | :---: | :---: | :---: |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:7:| Top Leaderboard Systems (Dec 10th, 2018) | | | | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:8:| Human | - | - | 82.3 | 91.2 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:9:| #1 Ensemble - nlnet | - | - | 86.0 | 91.7 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:10:| #2 Ensemble - QANet | - | - | 84.5 | 90.5 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:11:| Published | | | | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:12:| BiDAF+ELMo (Single) | - | 85.6 | - | 85.8 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:13:| R.M. Reader (Ensemble) | 81.2 | 87.9 | 82.3 | 88.5 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:14:| Ours | | | | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:15:| $\text{BERT}_{\text{BASE}}$ (Single) | 80.8 | 88.5 | - | - |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:16:| $\text{BERT}_{\text{LARGE}}$ (Single) | 84.1 | 90.9 | - | - |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:17:| $\text{BERT}_{\text{LARGE}}$ (Ensemble) | 85.8 | 91.8 | - | - |
+> C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:23:### TABLE 3: SQuAD 2.0 results
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:24:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:25:Caption: Table 3: SQuAD 2.0 results. We exclude entries that use BERT as one of 
+their components.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:26:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:27:| System | Dev EM | Dev F1 | Test EM | Test F1 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:28:| :--- | :---: | :---: | :---: | :---: |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:29:| Top Leaderboard Systems (Dec 10th, 2018) | | | | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:30:| Human | 86.3 | 89.0 | 86.9 | 89.5 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:31:| #1 Single - MIR-MRC (F-Net) | - | - | 74.8 | 78.0 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:32:| #2 Single - nlnet | - | - | 74.2 | 77.1 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:33:| Published | | | | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:34:| unet (Ensemble) | - | - | 71.4 | 74.9 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:35:| SLQA+ (Single) | - | - | 71.4 | 74.4 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:36:| Ours | | | | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:37:| $\text{BERT}_{\text{LARGE}}$ (Single) | 78.7 | 81.9 | 80.0 | 83.1 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:38:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:39:---
+> C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:41:### TABLE 4: SWAG Dev and Test accuracies
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:42:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:43:Caption: Table 4: SWAG Dev and Test accuracies. ${}^\dagger\text{Human}$ 
+performance is measured with 100 samples, as reported in the SWAG paper.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:44:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:45:| System | Dev | Test |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:46:| :--- | :---: | :---: |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:47:| ESIM+GloVe | 51.9 | 52.7 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:48:| ESIM+ELMo | 59.1 | 59.2 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:49:| OpenAI GPT | - | 78.0 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:50:| $\text{BERT}_{\text{BASE}}$ | 81.6 | - |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:51:| $\text{BERT}_{\text{LARGE}}$ | **86.6** | **86.3** |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:52:| Human (expert)${}^\dagger$ | - | 85.0 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:53:| Human (5 annotations)${}^\dagger$ | - | 88.0 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:54:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:55:---
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:56:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0007.md:57:### EQUATION (): non-null answer threshold
+> C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0008.md:1:### TABLE 5: Ablation over the pre-training tasks using the BERT_BASE 
+architecture
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0008.md:2:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0008.md:3:Table 5: Ablation over the pre-training tasks using the 
+$\text{BERT}_{\text{BASE}}$ architecture. “No NSP” is trained without the next sentence 
+prediction task. “LTR & No NSP” is trained as a left-to-right LM without the next sentence 
+prediction, like OpenAI GPT. “+ BiLSTM” adds a randomly initialized BiLSTM on top of the 
+“LTR + No NSP” model during fine-tuning.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0008.md:4:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0008.md:5:| Tasks | MNLI-m (Acc) | QNLI (Acc) | MRPC (Acc) | SST-2 (Acc) | SQuAD (F1) |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0008.md:6:| :--- | :---: | :---: | :---: | :---: | :---: |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0008.md:7:| $\text{BERT}_{\text{BASE}}$ | 84.4 | 88.4 | 86.7 | 92.7 | 88.5 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0008.md:8:| No NSP | 83.9 | 84.9 | 86.5 | 92.6 | 87.9 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0008.md:9:| LTR & No NSP | 82.1 | 84.3 | 77.5 | 92.1 | 77.8 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0008.md:10:| + BiLSTM | 82.1 | 84.1 | 75.7 | 91.6 | 84.9 |
+> C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:1:### TABLE 6: Ablation over BERT model size.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:2:Table 6: Ablation over BERT model size. #L = the number of layers; #H = hidden 
+size; #A = number of attention heads. "LM (ppl)" is the masked LM perplexity of held-out 
+training data.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:3:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:4:| #L | #H | #A | LM (ppl) | MNLI-m | MRPC | SST-2 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:5:| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:6:| 3 | 768 | 12 | 5.84 | 77.9 | 79.8 | 88.4 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:7:| 6 | 768 | 3 | 5.24 | 80.6 | 82.2 | 90.7 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:8:| 6 | 768 | 12 | 4.68 | 81.9 | 84.8 | 91.3 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:9:| 12 | 768 | 12 | 3.99 | 84.4 | 86.7 | 92.9 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:10:| 12 | 1024 | 16 | 3.54 | 85.7 | 86.9 | 93.3 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:11:| 24 | 1024 | 16 | 3.23 | 86.6 | 87.8 | 93.7 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:12:
+> C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:13:### TABLE 7: CoNLL-2003 Named Entity Recognition results.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:14:Table 7: CoNLL-2003 Named Entity Recognition results. Hyperparameters were 
+selected using the Dev set. The reported Dev and Test scores are averaged over 5 random 
+restarts using those hyperparameters.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:15:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:16:| System | Dev F1 | Test F1 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:17:| :--- | :---: | :---: |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:18:| ELMo (Peters et al., 2018a) | 95.7 | 92.2 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:19:| CVT (Clark et al., 2018) | - | 92.6 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:20:| CSE (Akbik et al., 2018) | - | **93.1** |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:21:| Fine-tuning approach | | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:22:| $\text{BERT}_{\text{LARGE}}$ | 96.6 | 92.8 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:23:| $\text{BERT}_{\text{BASE}}$ | 96.4 | 92.4 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:24:| Feature-based approach ($\text{BERT}_{\text{BASE}}$) | | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:25:| Embeddings | 91.0 | - |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:26:| Second-to-Last Hidden | 95.6 | - |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:27:| Last Hidden | 94.9 | - |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:28:| Weighted Sum Last Four Hidden | 95.9 | - |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0009.md:29:| Concat Last Four Hidden | 96.1 | - |
+> C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0016.md:9:### TABLE 8: Ablation over different masking strategies.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0016.md:10:- Caption: Table 8: Ablation over different masking strategies.
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0016.md:11:- Table:
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0016.md:12:| Masking Rates | | | Dev Set Results | | |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0016.md:13:| --- | --- | --- | --- | --- | --- |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0016.md:14:| MASK | SAME | RND | MNLI Fine-tune | NER Fine-tune | NER Feature-based |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0016.md:15:| 80% | 10% | 10% | 84.2 | 95.4 | 94.9 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0016.md:16:| 100% | 0% | 0% | 84.3 | 94.9 | 94.0 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0016.md:17:| 80% | 0% | 20% | 84.1 | 95.2 | 94.6 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0016.md:18:| 80% | 20% | 0% | 84.4 | 95.2 | 94.7 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0016.md:19:| 0% | 20% | 80% | 83.7 | 94.8 | 94.6 |
+  C:\Users\SHREEYA\Downloads\rag-notes-phase1.1\rag-notes\data\vision\a7b7a17d0cf9\031c4744\
+p0016.md:20:| 0% | 0% | 100% | 83.6 | 94.9 | 94.6 |
+
+

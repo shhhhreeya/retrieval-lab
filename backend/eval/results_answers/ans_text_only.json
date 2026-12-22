@@ -1,0 +1,114 @@
+[
+  {
+    "id": "q01",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 1 in bahdanau_nmt.pdf (p. 7), the BLEU scores for **RNNencdec-30** are:\n* On all sentences: $13.93$ [2]\n* On sentences without any unknown word (No UNK$^\\circ$): $24.19$ [2]"
+  },
+  {
+    "id": "q02",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 2 in bahdanau_nmt.pdf (p. 14), **RNNsearch-50⋆** was trained for **252** hours on a **Quadro K-6000** GPU [1]."
+  },
+  {
+    "id": "q03",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 2 in bahdanau_nmt.pdf (p. 14), the Train NLL of RNNsearch-50⋆ is $36.7$ and the Dev. NLL is $35.2$ [1]."
+  },
+  {
+    "id": "q04",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 2 in attention_is_all_you_need.pdf (p. 8), the ConvS2S Ensemble model achieved the following BLEU scores:\n* **English-to-German (EN-DE):** 26.36 [1]\n* **English-to-French (EN-FR):** 41.29 [1]"
+  },
+  {
+    "id": "q05",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 2 in attention_is_all_you_need.pdf (p. 8), the Transformer (base model) achieved the following BLEU scores:\n\n* **EN-DE:** 27.3 [1]\n* **EN-FR:** 38.1 [1]"
+  },
+  {
+    "id": "q06",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 3 in the document attention_is_all_you_need.pdf (p. 9), the dev perplexity (PPL) of the base model is $4.92$ and the dev BLEU is $25.8$ [1]."
+  },
+  {
+    "id": "q07",
+    "type": "table",
+    "pass": false,
+    "missing": [
+      "6.11",
+      "23.7"
+    ],
+    "answer": "Mujhe notes me ye nahi mila."
+  },
+  {
+    "id": "q08",
+    "type": "formula",
+    "pass": true,
+    "missing": [],
+    "answer": "According to attention_is_all_you_need.pdf (p. 6), the formula for odd dimension indices is:\n\n$\\text{PE}(pos, 2i+1) = \\cos(pos/10000^{2i/d_{\\text{model}}})$ [1]"
+  },
+  {
+    "id": "q09",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "Based on Table 1 in bert.pdf (page 6), the CoLA scores are:\n- **BERTBASE:** 52.1 [3]\n- **BERTLARGE:** 60.5 [3]"
+  },
+  {
+    "id": "q10",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "Based on Table 1 in bert.pdf (page 6), the GLUE Average score for OpenAI GPT is 75.1, and the GLUE Average score for BERTLARGE is 82.1 [1]."
+  },
+  {
+    "id": "q11",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 2 in `bert.pdf` (page 7), the Dev EM and Dev F1 scores for the $\\text{BERT}_{\\text{LARGE}}$ (Ensemble) are:\n- Dev EM: 85.8 [1]\n- Dev F1: 91.8 [1]"
+  },
+  {
+    "id": "q12",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 3 in bert.pdf (page 7), the Dev EM and Dev F1 for $\\text{BERT}_{\\text{LARGE}}$ (Single) on SQuAD 2.0 are **78.7** (Dev EM) and **81.9** (Dev F1) [3]."
+  },
+  {
+    "id": "q13",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 5 in `bert.pdf` (page 8), for the 'LTR & No NSP' configuration, the MRPC accuracy score is 77.5 and the SQuAD F1 score is 77.8 [2]."
+  },
+  {
+    "id": "q14",
+    "type": "table",
+    "pass": false,
+    "missing": [
+      "85.7",
+      "86.9",
+      "93.3"
+    ],
+    "answer": "Mujhe notes me ye nahi mila."
+  },
+  {
+    "id": "q15",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 7 in `bert.pdf` (page 9), the Dev F1 and Test F1 scores of $\\text{BERT}_{\\text{LARGE}}$ with the fine-tuning approach on the CoNLL-2003 Named Entity Recognition task are:\n\n* **Dev F1:** 96.6 [4]\n* **Test F1:** 92.8 [4]"
+  }
+]

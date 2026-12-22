@@ -1,0 +1,15 @@
+{"question": "In Table 1 of the Bahdanau et al. paper (bahdanau_nmt.pdf), what are the BLEU scores of RNNencdec-30 on all sentences and on sentences without unknown words?", "type": "table", "answer_contains": ["13.93", "24.19"]}
+{"question": "In Table 2 of the Bahdanau et al. paper (bahdanau_nmt.pdf), how many hours was RNNsearch-50* trained and on which GPU?", "type": "table", "answer_contains": ["252", "K-6000"]}
+{"question": "In Table 2 of the Bahdanau et al. paper (bahdanau_nmt.pdf), what are the Train NLL and Dev. NLL of RNNsearch-50*?", "type": "table", "answer_contains": ["36.7", "35.2"]}
+{"question": "In Table 2 of the Transformer paper (attention_is_all_you_need.pdf), what BLEU scores did ConvS2S Ensemble get on English-to-German and English-to-French?", "type": "table", "answer_contains": ["26.36", "41.29"]}
+{"question": "In Table 2 of the Transformer paper (attention_is_all_you_need.pdf), what BLEU scores did the Transformer (base model) get on EN-DE and EN-FR?", "type": "table", "answer_contains": ["27.3", "38.1"]}
+{"question": "In Table 3 of the Transformer paper (attention_is_all_you_need.pdf), what are the dev perplexity and dev BLEU of the base model?", "type": "table", "answer_contains": ["4.92", "25.8"]}
+{"question": "In Table 3 of the Transformer paper (attention_is_all_you_need.pdf), in the rows varying the number of layers N, what are the dev PPL and BLEU when N=2?", "type": "table", "answer_contains": ["6.11", "23.7"]}
+{"question": "What is the sinusoidal positional encoding formula for odd dimension indices in the Transformer paper?", "type": "formula", "answer_contains": ["cos", "10000"]}
+{"question": "In Table 1 of the BERT paper (bert.pdf), what are the CoLA scores of BERT_BASE and BERT_LARGE?", "type": "table", "answer_contains": ["52.1", "60.5"]}
+{"question": "In Table 1 of the BERT paper (bert.pdf), what is the GLUE Average score of OpenAI GPT and of BERT_LARGE?", "type": "table", "answer_contains": ["75.1", "82.1"]}
+{"question": "In Table 2 (SQuAD 1.1) of the BERT paper (bert.pdf), what are the Dev EM and Dev F1 of the BERT_LARGE ensemble?", "type": "table", "answer_contains": ["85.8", "91.8"]}
+{"question": "In Table 3 (SQuAD 2.0) of the BERT paper (bert.pdf), what are the Dev EM and Dev F1 of BERT_LARGE (single)?", "type": "table", "answer_contains": ["78.7", "81.9"]}
+{"question": "In Table 5 of the BERT paper (bert.pdf), what are the MRPC and SQuAD F1 scores of the 'LTR & No NSP' configuration?", "type": "table", "answer_contains": ["77.5", "77.8"]}
+{"question": "In Table 6 of the BERT paper (bert.pdf), for the model with 12 layers, hidden size 1024 and 16 attention heads, what are the MNLI-m, MRPC and SST-2 scores?", "type": "table", "answer_contains": ["85.7", "86.9", "93.3"]}
+{"question": "In Table 7 of the BERT paper (bert.pdf), what are the Dev F1 and Test F1 of BERT_LARGE with the fine-tuning approach on CoNLL-2003 NER?", "type": "table", "answer_contains": ["96.6", "92.8"]}

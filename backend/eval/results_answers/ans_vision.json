@@ -1,0 +1,107 @@
+[
+  {
+    "id": "q01",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 1 in **bahdanau_nmt.pdf** (page 7), the BLEU scores for **RNNencdec-30** are:\n- **All sentences:** 13.93 [1][3]\n- **Sentences without unknown words (No $\\text{UNK}^\\circ$):** 24.19 [1][3]"
+  },
+  {
+    "id": "q02",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "Based on Table 2 in `bahdanau_nmt.pdf` (page 14), **RNNsearch-50⋆** was trained for **252** hours on a **Quadro K-6000** GPU [1][3]."
+  },
+  {
+    "id": "q03",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 2 in bahdanau_nmt.pdf (page 14), the Train NLL and Dev. NLL of RNNsearch-$50^*$ are:\n\n* **Train NLL:** 36.7 [1][2]\n* **Dev. NLL:** 35.2 [1][2]"
+  },
+  {
+    "id": "q04",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "Based on Table 2 in `attention_is_all_you_need.pdf` (page 8), the ConvS2S Ensemble got the following BLEU scores:\n- **English-to-German (EN-DE):** 26.36 [1]\n- **English-to-French (EN-FR):** 41.29 [1][2]"
+  },
+  {
+    "id": "q05",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 2 in `attention_is_all_you_need.pdf`, the Transformer (base model) achieved the following BLEU scores:\n- **EN-DE:** 27.3 [1][2]\n- **EN-FR:** 38.1 [1][2]"
+  },
+  {
+    "id": "q06",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "Based on Table 3 in the Transformer paper (attention_is_all_you_need.pdf, page 9), the base model has a development perplexity (PPL) of $4.92$ and a development BLEU score of $25.8$ [1][2]."
+  },
+  {
+    "id": "q07",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 3 in attention_is_all_you_need.pdf (p. 9), when the number of layers $N = 2$, the dev perplexity (PPL) is $6.11$ and the BLEU score is $23.7$ [4]."
+  },
+  {
+    "id": "q08",
+    "type": "formula",
+    "pass": true,
+    "missing": [],
+    "answer": "According to attention_is_all_you_need.pdf, page 6 (visual description), the sinusoidal positional encoding formula for odd dimension indices is:\n\n$$PE_{(pos,2i+1)} = cos(pos/10000^{2i/d_{\\text{model}}})$$\n\nwhere $pos$ is the position and $i$ is the dimension [1]. (This is also given textually as $PE(pos,2i+1) = cos(pos/10000^{2i/dmodel})$ on page 6 [2])."
+  },
+  {
+    "id": "q09",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 1 in bert.pdf (p. 6), the CoLA scores are:\n- $\\text{BERT}_{\\text{BASE}}$: 52.1 [1]\n- $\\text{BERT}_{\\text{LARGE}}$: 60.5 [1]"
+  },
+  {
+    "id": "q10",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "Based on Table 1 in bert.pdf (page 6), the GLUE Average scores are:\n\n* **OpenAI GPT:** 75.1 [1][2]\n* **$\\text{BERT}_{\\text{LARGE}}$:** 82.1 [1][2]"
+  },
+  {
+    "id": "q11",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 2 in `bert.pdf` (page 7), the Dev EM and Dev F1 scores for the $\\text{BERT}_{\\text{LARGE}}$ (Ensemble) are:\n- **Dev EM:** 85.8 [1][2]\n- **Dev F1:** 91.8 [1][2]"
+  },
+  {
+    "id": "q12",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 3 in the BERT paper (bert.pdf, p. 7), the Dev EM and Dev F1 scores for $\\text{BERT}_{\\text{LARGE}}$ (Single) are:\n\n* **Dev EM:** 78.7 [1][5]\n* **Dev F1:** 81.9 [1][5]"
+  },
+  {
+    "id": "q13",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 5 in `bert.pdf` (page 8), for the 'LTR & No NSP' configuration, the MRPC accuracy score is $77.5$ and the SQuAD F1 score is $77.8$ [1][3]."
+  },
+  {
+    "id": "q14",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "According to Table 6 in **bert.pdf** (page 9), for the model with 12 layers, hidden size 1024, and 16 attention heads, the scores are:\n- MNLI-m: 85.7 [1]\n- MRPC: 86.9 [1]\n- SST-2: 93.3 [1]"
+  },
+  {
+    "id": "q15",
+    "type": "table",
+    "pass": true,
+    "missing": [],
+    "answer": "Based on Table 7 in `bert.pdf` (page 9), the Dev F1 and Test F1 scores for $\\text{BERT}_{\\text{LARGE}}$ with the fine-tuning approach on CoNLL-2003 Named Entity Recognition are:\n\n* **Dev F1:** 96.6 [1][5]\n* **Test F1:** 92.8 [1][5]\n\n*(Note: Both source [1] and source [5] provide this information from the same document, `bert.pdf`, page 9).*"
+  }
+]

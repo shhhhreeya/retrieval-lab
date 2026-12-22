@@ -1,0 +1,19 @@
+FIGURE / PLOT:
+- caption (verbatim) and figure number: Figure 2: The BLEU scores of the generated translations on the test set with respect to the lengths of the sentences. The results are on the full test set which includes sentences having unknown words to the models.
+- axes: 
+  - x-axis label: Sentence length
+  - x-axis range and unit: 0 to 60
+  - y-axis label: BLEU score
+  - y-axis range and unit: 0 to 30
+  - legend entries: RNNsearch-50, RNNsearch-30, RNNenc-50, RNNenc-30
+- for each series/line/bar:
+  - RNNsearch-50: rises from ~20 at x=0 to a peak of ~27 around x=30, then stays relatively flat around 26-27 up to x=60.
+  - RNNsearch-30: rises from ~20 at x=0 to a peak of ~26 around x=20, then gradually falls to ~20 at x=50 and ~18 at x=60.
+  - RNNenc-50: rises from ~17 at x=0 to a peak of ~22 around x=15, then steadily falls to ~4 at x=60.
+  - RNNenc-30: starts at ~15 at x=0, peaks at ~20 around x=10-15, then falls steeply to ~2 at x=60.
+- approximate values at a few x positions that are clearly readable:
+  - RNNsearch-50: ~26 at x=20, ~27 at x=30, ~26 at x=50
+  - RNNsearch-30: ~25 at x=20, ~23 at x=30, ~14 at x=50
+  - RNNenc-50: ~21 at x=20, ~14 at x=30, ~6 at x=50
+  - RNNenc-30: ~17 at x=20, ~10 at x=30, ~3 at x=50
+- one-sentence takeaway: RNNsearch models maintain high BLEU scores even for longer sentences, whereas RNNenc models degrade significantly as sentence length increases.

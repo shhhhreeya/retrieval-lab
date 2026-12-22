@@ -1,0 +1,49 @@
+[
+  {
+    "id": "q01",
+    "type": "text",
+    "question": "What optimizer and exact hyperparameter values were used to train the Transformer?",
+    "expected_answer": "Adam with beta1=0.9, beta2=0.98, epsilon=1e-9 and a warmup learning rate schedule (4000 steps).",
+    "expected_pages": [7],
+    "must_contain": ["Adam"]
+  },
+  {
+    "id": "q02",
+    "type": "text",
+    "question": "How many identical layers are in the encoder stack?",
+    "expected_answer": "N = 6 identical layers.",
+    "expected_pages": [3],
+    "must_contain": ["6"]
+  },
+  {
+    "id": "q03",
+    "type": "text",
+    "question": "How many parallel attention heads does the base model use?",
+    "expected_answer": "h = 8 heads.",
+    "expected_pages": [5],
+    "must_contain": ["8"]
+  },
+  {
+    "id": "q04",
+    "type": "table",
+    "question": "What BLEU score did the Transformer (big) get on English-to-German, and how does it compare with ConvS2S Ensemble?",
+    "expected_answer": "Fill from Table 2 after checking the PDF yourself.",
+    "expected_pages": [8],
+    "must_contain": ["BLEU"]
+  },
+  {
+    "id": "q05",
+    "type": "formula",
+    "question": "What is the formula for scaled dot-product attention?",
+    "expected_answer": "Attention(Q,K,V) = softmax(QK^T / sqrt(d_k)) V",
+    "expected_pages": [4],
+    "must_contain": ["softmax"]
+  },
+  {
+    "id": "q06",
+    "type": "unanswerable",
+    "question": "Which GPU cluster did the authors use to train GPT-4?",
+    "expected_answer": "Not in the document: the correct behaviour is to refuse.",
+    "expected_pages": []
+  }
+]
