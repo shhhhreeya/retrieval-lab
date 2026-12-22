@@ -1,4 +1,4 @@
-# RAG Notes: chat with research papers, with page-level citations
+# RetrievalLab: chat with research papers, with page-level citations
 
 A full-stack RAG app for asking questions about PDFs (papers, lecture notes). Answers stream in real time, every claim links to the exact **page of the original PDF**, and figures/tables are read by a vision model so questions about them work too.
 
